@@ -1,0 +1,392 @@
+html{
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  font-family: "Fraunces", serif;
+  background-color: #fff;
+}
+
+/* --- NAVIGATION --- */
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 20px 80px;
+  padding: 1rem;
+}
+.logo-nav {
+  width: 235px;
+}
+.nav-list {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+}
+.nav-list a {
+  color: #83888F;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+/* --- HERO SECTION --- */
+.hero {
+  background: url("/Image/plan-image/Bitmap-plan.png");
+  width: 1280px;
+  height: 450px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+}
+.hero-content {
+  margin-right: 620px;
+}
+.hero-content h1 {
+  width: 485px;
+  font-size: 72px;
+  font-weight: 900;
+  color: #ffffff;
+}
+.hero-content p {
+  width: 445px;
+  font-size: 16px;
+  line-height: 26px;
+  font-weight: 400;
+  color: #FEFCF7;
+}
+/* --- PLAN SECTION --- */
+.plan {
+  margin: 170px auto;
+  width: 1280px;
+  height: 653px;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  text-align: start;
+  border-radius: 10px;
+  background-color: #333D4B;
+}
+.plan-border {
+  width: 760px;
+  height: 1px;
+  background-color: #FDD6BA;
+  margin: 90px;
+}
+.plan-steps {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  text-align: start;
+  width: 1150px;
+  margin-left: 90px;
+}
+.step {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  text-align: start;
+  gap: 20px;
+  width: 350px;
+;
+}
+.step h1 {
+  width: 90px;
+  font-size: 72px;
+  font-weight: 900;
+  color: #FDD6BA;
+  margin: 0;
+}
+.step h3 {
+  width: 255px;
+  font-size: 38px;
+  line-height: 36px;
+  font-weight: 900;
+  color: #FEFCF7;
+  margin: 0;
+}
+.step p {
+  width: 285px;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  color: #FEFCF7;
+}
+
+/* --- COFFEE CARD SECTION --- */
+.coffee-cards {
+  margin: 0 auto;
+  width: 1280px;
+  height: 4000px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  position: relative;
+}
+.cards-content {
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+  position: absolute;
+  top: 0;
+  left: 480px;
+}
+.card-item {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  position: absolute;
+  top: 0;
+  left: 80px;
+}
+.card-item h3 {
+  width: 150px;
+  font-size: 21px;
+  font-weight: 700;
+  color: #333D4B;
+  margin-bottom: 20px;
+}
+.card-item .border-line {
+  width: 255px;
+  height: 1px;
+  background-color: #83888F;
+  margin-bottom: 5px;
+}
+.card-item-2 h2 {
+  width: 632px;
+  font-size: 40px;
+  font-weight: 900;
+  color: #333D4B;
+  margin-bottom: 56px;
+}
+.cards-1 {
+  display: flex;
+  flex-direction: row;
+  align-items: start;
+  gap: 20px;
+}
+.card-text-1 {
+  width: 228px;
+  height: 250px;
+  background-color: #F4F1EB;
+  border-radius: 10px;
+}
+.card-text-2 {
+  width: 228px;
+  height: 250px;
+  background-color: #0E8784;
+  border-radius: 10px;
+}
+.card-text-3 {
+  width: 228px;
+  height: 250px;
+  background-color: #FDD6BA;
+  border-radius: 10px;
+}
+.card-text-1 h3{
+  width: 99px;
+  font-size: 24px;
+  font-weight: 900;
+  color: #333D4B;
+  margin: 30px;
+}
+.card-text-2 h3{
+  width: 99px;
+  font-size: 24px;
+  font-weight: 900;
+  color: #FEFCF7;
+  margin: 30px;
+}
+.card-text-3 h3{
+  width: 99px;
+  font-size: 24px;
+  font-weight: 900;
+  color: #333D4B;
+  margin: 30px;
+}
+.card-text-1 p{
+  width: 172px;
+  line-height: 26px;
+  font-size: 16px;
+  font-weight: 400;
+  color: #83888F;
+  margin: 0 30px;
+}
+.card-text-2 p{
+  width: 172px;
+  line-height: 26px;
+  font-size: 16px;
+  font-weight: 400;
+  color: #FEFCF7;
+  margin: 0 30px;
+}
+.card-text-3 p{
+  width: 172px;
+  line-height: 26px;
+  font-size: 16px;
+  font-weight: 400;
+  color: #333D4B;
+  margin: 0 30px;
+}
+.card-item-3 h2 {
+  width: 632px;
+  font-size: 40px;
+  font-weight: 900;
+  color: #333D4B;
+  margin-top: 80px;
+}
+.card-item-3 .cards-2 {
+  display: flex;
+  flex-direction: row;
+  align-items: start;
+  gap: 20px;
+  margin-top: 20px;
+}
+.card-text-4 {
+  width: 228px;
+  height: 250px;
+  background-color: #F4F1EB;
+  border-radius: 10px;
+}
+.card-text-5 {
+  width: 228px;
+  height: 250px;
+  background-color: #0E8784;
+  border-radius: 10px;
+}
+.card-text-6 {
+  width: 228px;
+  height: 250px;
+  background-color: #F4F1EB;
+  border-radius: 10px;
+}
+.card-text-4 h3{
+  width: 99px;
+  font-size: 24px;
+  font-weight: 900;
+  color: #333D4B;
+  margin: 30px;
+}
+.card-text-5 h3{
+  width: 99px;
+  font-size: 24px;
+  font-weight: 900;
+  color: #FEFCF7;
+  margin: 30px;
+}
+.card-text-6 h3{
+  width: 99px;
+  font-size: 24px;
+  font-weight: 900;
+  color: #333D4B;
+  margin: 30px;
+}
+.card-text-4 p{
+  width: 172px;
+  line-height: 26px;
+  font-size: 16px;
+  font-weight: 400;
+  color: #83888F;
+  margin: 0 30px;
+}
+.card-text-5 p{
+  width: 172px;
+  line-height: 26px;
+  font-size: 16px;
+  font-weight: 400;
+  color: #FEFCF7;
+  margin: 0 30px;
+}
+.card-text-6 p{
+  width: 172px;
+  line-height: 26px;
+  font-size: 16px;
+  font-weight: 400;
+  color: #333D4B;
+  margin: 0 30px;
+}
+.card-item-4 h2 {
+  width: 632px;
+  font-size: 40px;
+  font-weight: 900;
+  color: #333D4B;
+  margin-top: 80px;
+}
+.card-item-4 .cards-3 {
+  display: flex;
+  flex-direction: row;
+  align-items: start;
+  gap: 20px;
+  margin-top: 20px;
+}
+.card-text-7 {
+  width: 228px;
+  height: 250px;
+  background-color: #0E8784;
+  border-radius: 10px;
+}
+.card-text-8 {
+  width: 228px;
+  height: 250px;
+  background-color: #F4F1EB;
+  border-radius: 10px;
+}
+.card-text-9 {
+  width: 228px;
+  height: 250px;
+  background-color: #F4F1EB;
+  border-radius: 10px;
+}
+.card-text-7 h3{
+  width: 99px;
+  font-size: 24px;
+  font-weight: 900;
+  color: #FEFCF7;
+  margin: 30px;
+}
+.card-text-8 h3{
+  width: 99px;
+  font-size: 24px;
+  font-weight: 900;
+  color: #333D4B;
+  margin: 30px;
+}
+.card-text-9 h3{
+  width: 99px;
+  font-size: 24px;
+  font-weight: 900;
+  color: #333D4B;
+  margin: 30px;
+}
+.card-text-7 p{
+  width: 172px;
+  line-height: 26px;
+  font-size: 16px;
+  font-weight: 400;
+  color: #FEFCF7;
+  margin: 0 30px;
+}
+.card-text-8 p{
+  width: 172px;
+  line-height: 26px;
+  font-size: 16px;
+  font-weight: 400;
+  color: #333D4B;
+  margin: 0 30px;
+}
+.card-text-9 p{
+  width: 172px;
+  line-height: 26px;
+  font-size: 16px;
+  font-weight: 400;
+  color: #333D4B;
+  margin: 0 30px;
+}

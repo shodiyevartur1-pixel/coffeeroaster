@@ -1,0 +1,224 @@
+html{
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  font-family: "Fraunces", serif;
+  background-color: #fff;
+}
+
+/* --- NAVIGATION --- */
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 20px 80px;
+  padding: 1rem;
+}
+.logo-nav {
+  width: 235px;
+}
+.nav-list {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+}
+.nav-list a {
+  color: #83888F;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+}
+/* --- HERO SECTION --- */
+.hero-section {
+  width: 1280px;
+  height: 450px;
+  background: url("../Image/about-image/Group-7.png");
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  border-radius: 10px;
+}
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  text-align: start;
+  margin-right: 620px;
+}
+.hero-content h1 {
+  width: 188px;
+  font-size: 40px;
+  font-weight: 900;
+  color: #ffffff;
+}
+.hero-content p {
+  width: 445px;
+  font-size: 16px;
+  color: #ffffff;
+  margin-top: 10px;
+  line-height: 26px;
+}
+/* --- ABOUT CONTENT --- */
+.our-commitment {
+  width: 1280px;
+  margin: 168px auto;
+  display: flex;
+  justify-content: center;
+}
+.commitment-content {
+  display: flex;
+  gap: 100px;
+  align-items: center;
+}
+.commitment-content-text h2 {
+  font-size: 32px;
+  font-weight: 900;
+  margin: 0 0 1rem 0;
+  color: #333D4B;
+}
+.commitment-content-text p {
+  width: 540px;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  width: 600px;
+  color: #333D4B;
+}
+.commitment-content img {
+  width: 445px;
+}
+/* --- UNCOMPROMISING QUALITY --- */
+.uncompromising-quality {
+  width: 1280px;
+  height: 474px;
+  margin: 208px auto;
+  display: flex;
+  justify-content: center;
+  background-color: #333D4B;
+  border-radius: 10px;
+}
+.quality-content {
+  display: flex;
+  gap: 100px;
+  align-items: center;
+  position: relative;
+}
+.quality-content img {
+  width: 445px;
+  border-radius: 10px;
+  position: absolute;
+  top: -70px;
+  left: 175px;
+}
+.quality-content-text {
+  display: flex;
+  flex-direction: column;
+  text-align: start;
+  margin-left: -500px;
+}
+.quality-content-text h2 {
+  width: 517px;
+  font-size: 40px;
+  font-weight: 900;
+  margin: 0 0 1rem 0;
+  color: #FFFFFF;
+}
+.quality-content-text p {
+  width: 540px;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 26px;
+  width: 600px;
+  color: #FEFCF7;
+}
+/* Card section styles */
+.card-3 {
+  width: 1045px;
+  height: 366px;
+  margin: 168px auto;
+  display: flex;
+  align-items: start;
+  justify-content: center;
+  flex-direction: column;
+  gap: 2rem;
+}
+.card-text h2 {
+  width: 255px;
+  font-size: 24px;
+  font-weight: 900;
+  margin-bottom: 70px;
+  margin-top: 50px;
+  color: #83888F;
+}
+.card-content {
+  margin: 0 auto;
+  padding: 0 auto;
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  gap: 9rem;
+}
+.card-item {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  margin-bottom: 80px;
+}
+.card-item h3 {
+  width: 272px;
+  font-size: 32px;
+  font-weight: 700;
+  color: #333D4B;
+  margin-top: 45px;
+}
+.card-item p {
+  width: 285px;
+  font-size: 16px;
+  font-weight: 400;
+  color: #83888F;
+}
+
+/* --- fOOTER SECTION --- */
+.footer-content {
+  background: #2C343E;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 20px 80px;
+  padding: 2rem 3rem;
+}
+.footer-logo {
+  width: 235px;
+}
+
+.social-icon {
+  width: 24px;
+  margin: 0;
+}
+.nav-social {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.nav-lists {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  margin-right: 450px;
+  padding: 0;
+}
+.nav-lists a {
+  color: #83888F;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
